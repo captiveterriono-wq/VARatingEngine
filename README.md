@@ -2,7 +2,7 @@
 
 A pure-Swift implementation of the U.S. Department of Veterans Affairs **combined disability rating** math (38 CFR §4.25) and the **bilateral factor** (38 CFR §4.26). No UI, no storage, no networking — just the math, with unit tests that verify it against the VA's published combined-ratings table.
 
-This is the engine that powers the [VetCompass](https://github.com/) iOS app. It is open-sourced separately so that any veteran (or their representative) can verify the math is correct.
+This is the engine that powers the [VetCompass](https://github.com/captiveterriono-wq/VetCompass) iOS app. It is open-sourced separately so that any veteran (or their representative) can verify the math is correct.
 
 ## Why this exists separately
 
@@ -64,7 +64,7 @@ Add it to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/YOUR_USERNAME/VARatingEngine", from: "1.0.0"),
+    .package(url: "https://github.com/captiveterriono-wq/VARatingEngine", from: "1.0.0"),
 ]
 ```
 
